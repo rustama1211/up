@@ -1,7 +1,7 @@
 url: https://mitsubishimotorsid-mobileapp.com/app/login
-status: up
+status: degraded
 code: 200
-responseTime: 1737
-lastUpdated: 2026-12-17T03:14:18.032Z
+responseTime: 8591
+lastUpdated: 2026-12-17T08:03:44.781Z
 startTime: 2023-09-11T02:50:45.556Z
 generator: Upptime <https://github.com/upptime/upptime>
