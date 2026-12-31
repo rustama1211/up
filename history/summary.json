@@ -6,22 +6,21 @@
     "slug": "mitsubishi",
     "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "98.14%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "98.15%",
     "uptimeYear": "99.79%",
     "time": 5063,
-    "timeDay": 6707,
-    "timeWeek": 7117,
-    "timeMonth": 6239,
+    "timeDay": 5133,
+    "timeWeek": 7075,
+    "timeMonth": 6184,
     "timeYear": 5462,
     "dailyMinutesDown": {
       "2026-07-17": 214,
       "2026-10-22": 24,
       "2026-10-28": 49,
       "2026-12-19": 214,
-      "2026-12-18": 597,
-      "2026-12-30": 1
+      "2026-12-18": 597
     }
   }
 ]
