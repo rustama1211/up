@@ -4,23 +4,24 @@
     "url": "https://mitsubishimotorsid-mobileapp.com/app/login",
     "icon": "https://icons.duckduckgo.com/ip3/mitsubishimotorsid-mobileapp.com.ico",
     "slug": "mitsubishi",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.15%",
     "uptimeYear": "99.79%",
     "time": 5075,
-    "timeDay": 7603,
-    "timeWeek": 7367,
-    "timeMonth": 6165,
-    "timeYear": 5472,
+    "timeDay": 5587,
+    "timeWeek": 7114,
+    "timeMonth": 6108,
+    "timeYear": 5467,
     "dailyMinutesDown": {
       "2026-07-17": 214,
       "2026-10-22": 24,
       "2026-10-28": 49,
       "2026-12-19": 214,
-      "2026-12-18": 597
+      "2026-12-18": 597,
+      "2027-01-01": 1
     }
   }
 ]
